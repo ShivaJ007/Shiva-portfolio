@@ -125,8 +125,8 @@ export const HeroSection = () => {
                 icon: FaLinkedin,
                 href: "https://www.linkedin.com/in/shivakumar-482b69211",
               },
-              { name: "Twitter", icon: FaTwitter, href: "#" },
-              { name: "Blog", icon: PenLine, href: "https://x.com/ShivaKu98" },
+              { name: "Twitter", icon: FaTwitter, href: "https://x.com/ShivaKu98" },
+              { name: "Blog", icon: PenLine, href: "https://dev.to/" },
             ].map((social) => (
               <a
                 key={social.name}
